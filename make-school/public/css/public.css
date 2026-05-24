@@ -1,0 +1,103 @@
+/* MAKE SCHOOL — Public CSS */
+.ms-public-wrap{max-width:1100px;margin:24px auto;padding:0 16px;color:#1f2937;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;}
+.ms-card{background:#fff;border:1px solid #e5e7eb;border-radius:12px;padding:20px;box-shadow:0 1px 2px rgba(15,23,42,.05);margin-bottom:18px;}
+.ms-card-wide{max-width:920px;margin-left:auto;margin-right:auto;}
+.ms-section-title{margin:0 0 4px;font-size:24px;font-weight:700;}
+.ms-muted{color:#6b7280;}
+.ms-muted-small{font-size:12px;}
+.ms-row{display:flex;gap:18px;flex-wrap:wrap;}
+.ms-col{flex:1;min-width:240px;}
+.ms-pre{white-space:pre-wrap;background:#f9fafb;border-radius:6px;padding:8px;font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace;font-size:12px;}
+
+.ms-form .ms-field{display:block;margin-bottom:14px;}
+.ms-form .ms-field>span{display:block;font-weight:600;margin-bottom:6px;color:#111827;font-size:13px;}
+.ms-form input[type=text],.ms-form input[type=email],.ms-form input[type=password],.ms-form input[type=number],.ms-form input[type=date],.ms-form input[type=url],.ms-form select,.ms-form textarea{
+	width:100%;padding:10px 12px;border:1px solid #d1d5db;border-radius:8px;font-size:14px;background:#fff;color:#111827;box-sizing:border-box;
+}
+.ms-form input:focus,.ms-form select:focus,.ms-form textarea:focus{outline:none;border-color:#2563eb;box-shadow:0 0 0 3px rgba(37,99,235,.15);}
+.ms-form input[type=file]{padding:8px 0;}
+.ms-checkbox{display:flex;align-items:center;gap:8px;font-size:13px;}
+.ms-form-actions{margin-top:12px;}
+
+.ms-grid-form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;}
+.ms-grid-form .ms-field{margin-bottom:0;}
+.ms-grid-form .ms-field-wide{grid-column:1 / -1;}
+@media(max-width:640px){.ms-grid-form{grid-template-columns:1fr;}}
+
+.ms-btn{display:inline-block;padding:9px 16px;border:1px solid #d1d5db;background:#fff;color:#111827;border-radius:8px;cursor:pointer;text-decoration:none;font-weight:600;font-size:13px;}
+.ms-btn:hover{background:#f3f4f6;}
+.ms-btn-primary{background:#2563eb;color:#fff;border-color:#2563eb;}
+.ms-btn-primary:hover{background:#1d4ed8;color:#fff;}
+.ms-btn-block{width:100%;padding:12px;font-size:15px;}
+.ms-btn-small{padding:5px 10px;font-size:12px;}
+.ms-btn[disabled]{opacity:.55;cursor:not-allowed;}
+
+.ms-notice{padding:12px 14px;border-radius:8px;border:1px solid;margin:0 0 14px;font-size:14px;}
+.ms-notice-success{background:#ecfdf5;border-color:#a7f3d0;color:#065f46;}
+.ms-notice-error{background:#fef2f2;border-color:#fecaca;color:#991b1b;}
+.ms-notice-warning{background:#fffbeb;border-color:#fde68a;color:#92400e;}
+.ms-notice-info{background:#eff6ff;border-color:#bfdbfe;color:#1e40af;}
+
+.ms-pill{display:inline-block;padding:3px 10px;border-radius:999px;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;background:#e5e7eb;color:#374151;}
+.ms-pill-pending{background:#fef3c7;color:#92400e;}
+.ms-pill-approved,.ms-pill-paid,.ms-pill-active{background:#d1fae5;color:#065f46;}
+.ms-pill-rejected,.ms-pill-unpaid,.ms-pill-inactive{background:#fee2e2;color:#991b1b;}
+.ms-pill-partially_paid{background:#dbeafe;color:#1e40af;}
+
+.ms-table{width:100%;border-collapse:collapse;}
+.ms-table th,.ms-table td{padding:9px 10px;border-bottom:1px solid #e5e7eb;text-align:left;font-size:13px;vertical-align:top;}
+.ms-table th{background:#f9fafb;font-weight:700;color:#374151;}
+.ms-table tr:hover{background:#f9fafb;}
+
+/* Auth */
+.ms-auth-wrap{min-height:520px;display:flex;align-items:center;justify-content:center;padding:32px 16px;background:linear-gradient(135deg,#eff6ff 0%,#dbeafe 100%);border-radius:12px;}
+.ms-auth-card{background:#fff;border-radius:16px;padding:32px;width:100%;max-width:420px;box-shadow:0 10px 30px rgba(15,23,42,.08);}
+.ms-auth-logo{max-width:80px;margin:0 auto 12px;display:block;}
+.ms-auth-title{margin:0;font-size:22px;text-align:center;}
+.ms-auth-sub{text-align:center;color:#6b7280;margin:4px 0 18px;}
+.ms-auth-form .ms-field{margin-bottom:14px;}
+.ms-auth-foot{text-align:center;margin-top:14px;font-size:13px;}
+.ms-auth-foot a{color:#2563eb;text-decoration:none;}
+.ms-sep{margin:0 8px;color:#9ca3af;}
+
+/* Dashboards */
+.ms-dashboard .ms-dash-header{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-bottom:18px;}
+.ms-stat-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-bottom:18px;}
+@media(max-width:760px){.ms-stat-grid{grid-template-columns:repeat(2,1fr);}}
+.ms-stat-card{background:#fff;border:1px solid #e5e7eb;border-radius:12px;padding:16px;display:flex;flex-direction:column;gap:4px;}
+.ms-stat-num{font-size:24px;font-weight:700;color:#111827;}
+.ms-stat-label{font-size:12px;color:#6b7280;text-transform:uppercase;letter-spacing:.04em;}
+
+/* Tabs */
+.ms-tabs .ms-tab-nav{display:flex;gap:4px;border-bottom:1px solid #e5e7eb;margin-bottom:14px;}
+.ms-tabs .ms-tab-nav a{padding:10px 14px;cursor:pointer;border-bottom:2px solid transparent;color:#6b7280;font-weight:600;text-decoration:none;}
+.ms-tabs .ms-tab-nav a.active{border-color:#2563eb;color:#1d4ed8;}
+.ms-tab-pane{display:none;}
+.ms-tab-pane.active{display:block;}
+
+/* Attendance heatmap */
+.ms-attendance-row{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0;}
+.ms-att-day{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:6px;font-size:12px;font-weight:600;background:#e5e7eb;color:#374151;}
+.ms-att-present,.ms-att-day.ms-att-present{background:#10b981;color:#fff;}
+.ms-att-late,.ms-att-day.ms-att-late{background:#f59e0b;color:#fff;}
+.ms-att-absent,.ms-att-day.ms-att-absent{background:#ef4444;color:#fff;}
+.ms-att-key{display:inline-block;width:14px;height:14px;border-radius:3px;vertical-align:middle;margin-right:4px;}
+
+/* Teacher attendance grid */
+.ms-attendance-filter{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;align-items:end;}
+@media(max-width:760px){.ms-attendance-filter{grid-template-columns:repeat(2,1fr);}}
+.ms-attendance-filter .ms-field-button button{width:100%;}
+
+.ms-roster-wrap{margin-top:18px;}
+.ms-roster-table{width:100%;border-collapse:collapse;}
+.ms-roster-table th,.ms-roster-table td{padding:10px;border-bottom:1px solid #e5e7eb;text-align:left;}
+.ms-roster-table th{background:#f9fafb;}
+.ms-att-radio{display:inline-flex;align-items:center;gap:6px;margin-right:14px;font-size:13px;}
+
+/* LMS */
+.ms-lms-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;}
+@media(max-width:760px){.ms-lms-grid{grid-template-columns:1fr;}}
+.ms-lms-item{background:#f9fafb;border:1px solid #e5e7eb;border-radius:10px;padding:14px;}
+.ms-lms-item header{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;}
+.ms-video-wrap{position:relative;padding-bottom:56.25%;height:0;border-radius:8px;overflow:hidden;background:#000;margin:6px 0;}
+.ms-video-wrap iframe{position:absolute;inset:0;width:100%;height:100%;border:0;}
